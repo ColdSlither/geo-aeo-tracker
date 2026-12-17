@@ -133,7 +133,6 @@ async function triggerSnapshot(
     {
       url: platform.targetUrl,
       prompt: keyword,
-      country: "US",
     },
   ];
 
